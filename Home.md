@@ -11,7 +11,7 @@
 ```
 # Contents
 - Hardware description
-  - [Wiring Pinout and Size](Wiring_Pinout_and_Size)
+  - [Wiring Pinout and Size](Wiring_Pinout_and_Size#Board wiring diagram)
   - [Comparison Nano V1.x](Comparison)
 - Preparing the project
   - [Visual Studio Code](Visual_Studio_Code)
