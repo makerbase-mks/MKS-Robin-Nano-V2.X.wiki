@@ -13,14 +13,14 @@
 - Hardware description
   - [Wiring Pinout and Size](Wiring_Pinout_and_Size)
   - [Comparison Nano V1.x](Comparison)
-- [Preparing the project](Preparing_the_project)
+- Preparing the project
   - [Visual Studio Code](Visual_Studio_Code)
   - [Download Marlin 2.x](Download_Marlin)
   - [Using MKS TOOL](Using_MKS_TOOL)
-- [Build update marlin firmware](Build_update_marlin_firmware)
+- Build update marlin firmware
   - [Build firmware](Build_firmware)
   - [Update firmware](Update_firmware)
-- [Configuring the hardware](Configuring_the_hardware)
+- Configuring the hardware
   - [Drivers MKS TMC2225/2208/2209 V2](Drivers_MKS_TMC_UART_mode)
   - [Drivers MKS TMC2130](Drivers_MKS_TMC_SPI_mode)
   - [Display MKS TS35](Display_MKS_TS35)
@@ -30,5 +30,5 @@
   - [Auto power off MKS PWC](MKS_PWC)
   - [Power off protect the model MKS UPS](MKS_UPS)
   - [Material detection module MKS FES](MKS_FES)
-- [Video Tutorials](Video_Tutorials)
-- [FAQ](FAQ)
+- Video Tutorials
+- FAQ
