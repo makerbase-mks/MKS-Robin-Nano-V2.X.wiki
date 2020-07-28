@@ -1,4 +1,4 @@
-# Build firmware
+# Build_firmware
 - Download MKS-Robin-Nano-Marlin2.0-Firmware
 ![1_DOWNLOAD_FIRMWARE](https://github.com/makerbase-mks/MKS-Robin-Nano-V2/blob/master/hardware/Image-V2/1_DOWNLOAD_FIRMWARE.png)
 
@@ -14,7 +14,7 @@
 - Build firmware
 ![7_BUILD_FIRMWARE](https://github.com/makerbase-mks/MKS-Robin-Nano-V2/blob/master/hardware/Image-V2/7_BUILD_FIRMWARE.png)
 
-# Update firmware
+# Update_firmware
 - Copy Nano35.bin file to TF card
 ![8_COPYFILE](https://github.com/makerbase-mks/MKS-Robin-Nano-V2/blob/master/hardware/Image-V2/8_COPYFILE.png)
 
