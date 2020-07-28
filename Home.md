@@ -10,7 +10,7 @@
           Support MKS Robin WIFI for cloud printing and supports firmware update by SD card…
 ```
 # Contents
-- [Hardware description](Hardware_description)
+- Hardware description
   - [Wiring Pinout and Size](Wiring_Pinout_and_Size)
   - [Comparison Nano V1.x](Comparison)
 - [Preparing the project](Preparing_the_project)
