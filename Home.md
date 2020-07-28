@@ -18,8 +18,8 @@
   - [Download Marlin 2.x](Download_Marlin)
   - [Using MKS TOOL](Using_MKS_TOOL)
 - Build update marlin firmware
-  - [Build firmware](Build_firmware)
-  - [Update firmware](Update_firmware)
+  - [Build firmware](Build_update_marlin_firmware#Build_firmware)
+  - [Update firmware](Build_update_marlin_firmware#Update_firmware)
 - Configuring the hardware
   - [Drivers MKS TMC2225/2208/2209 V2](Drivers_MKS_TMC_UART_mode)
   - [Drivers MKS TMC2130](Drivers_MKS_TMC_SPI_mode)
