@@ -16,5 +16,5 @@
   - [Auto power off MKS PWC](MKS_PWC)
   - [Power off protect the model MKS UPS](MKS_UPS)
   - [Material detection module MKS FES](MKS_FES)
-- Video Tutorials
-- FAQ
+- [Video Tutorials](Video_Tutorials)
+- [FAQ](FAQ)
