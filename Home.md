@@ -15,7 +15,7 @@
   - [Comparison Nano V1.x](Comparison)
 - Marlin firmware(Marlin_firmware)
 - Configuring the hardware
-  - [Drivers MKS TMC2225/2208](Drivers_MKS_TMC2225/2208)
+  - [Drivers MKS TMC2225/2208](Drivers_MKS_TMC2225_2208)
   - [Drivers MKS TMC2209 V2.0](Drivers_MKS_TMC2209_V2)
   - [Drivers MKS TMC2130](Drivers_MKS_TMC_SPI_mode)
   - [Display MKS TS35](Display_MKS_TS35)
