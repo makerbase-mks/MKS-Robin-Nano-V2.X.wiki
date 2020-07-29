@@ -1,6 +1,6 @@
 # Motherboard connect
 - LCD screen connect nano v2.0 motherboard by EXP1,EXP2
-- LCD screen include LCD12864, LCD2004, MKS MINI12864 and so on
+- LCD screen include MKS TS35, LCD12864, LCD2004, MKS MINI12864 and so on
 
 # Marlin firmware setting
 - Nano V2.0 motherboard general setting
