@@ -1,5 +1,5 @@
 - [Nano V2 Wiki](Home)
-- [Hardware description](Hardware_description)
+- [Hardware description](Wiring_Pinout_and_Size)
   - [Wiring Pinout and Size](Wiring_Pinout_and_Size)
   - [Comparison Nano V1.x](Comparison)
 - [Preparing the project](Preparing_the_project)
