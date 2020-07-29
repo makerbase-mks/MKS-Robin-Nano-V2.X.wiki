@@ -13,15 +13,10 @@
 - Hardware description
   - [Wiring Pinout and Size](Wiring_Pinout_and_Size)
   - [Comparison Nano V1.x](Comparison)
-- Preparing the project
-  - [Visual Studio Code](Visual_Studio_Code)
-  - [Download Marlin 2.x](Download_Marlin)
-  - [Using MKS TOOL](Using_MKS_TOOL)
-- Build update marlin firmware
-  - [Build firmware](Build_update_marlin_firmware#Build_firmware)
-  - [Update firmware](Build_update_marlin_firmware#Update_firmware)
+- Marlin firmware(Marlin_firmware)
 - Configuring the hardware
-  - [Drivers MKS TMC2225/2208/2209 V2](Drivers_MKS_TMC_UART_mode)
+  - [Drivers MKS TMC2225/2208](Drivers_MKS_TMC2225/2208)
+  - [Drivers MKS TMC2209 V2.0](Drivers_MKS_TMC2209_V2)
   - [Drivers MKS TMC2130](Drivers_MKS_TMC_SPI_mode)
   - [Display MKS TS35](Display_MKS_TS35)
   - [Display LCD12864](Display_LCD12864)
