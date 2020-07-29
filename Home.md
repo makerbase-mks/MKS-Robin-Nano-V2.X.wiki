@@ -25,7 +25,7 @@
   - [Drivers MKS TMC2130](Drivers_MKS_TMC_SPI_mode)
   - [Display MKS TS35](Display_MKS_TS35)
   - [Display LCD12864](Display_LCD12864)
-  - [WIFI MKS Robin WIFI](WIFI_MKS_Robin_WIFI)
+  - [MKS Robin WIFI](MKS_Robin_WIFI)
   - [Auto Bed Leveling Sensor 3D Touch](3D_TOUCH)
   - [Auto power off MKS PWC](MKS_PWC)
   - [Power off protect the model MKS UPS](MKS_UPS)
