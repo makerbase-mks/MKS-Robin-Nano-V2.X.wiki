@@ -39,8 +39,8 @@ MKS TMC2208 and MKS TMC2225 are used in exactly the same way.The only difference
     - Set **#define SERIAL_PORT -1** in Configuration.h file
     - Set **#define SERIAL_PORT_2 3** in Configuration.h file and it use to connect to host
     - Enable **MKS TS35** display screen
-      - If you download mks path nano firmware, you need enable **#define TFT_LITTLE_VGL_UI** and **#define SPI_GRAPHICAL_TFT**
-      - If you download marlin2.0.6 firmware, you only need enable **#define TFT_LVGL_UI_SPI**
+      - If use mks path nano firmware, you need enable **#define TFT_LITTLE_VGL_UI** and **#define SPI_GRAPHICAL_TFT**
+      - If use marlin2.0.6 firmware, you only need enable **#define TFT_LVGL_UI_SPI**
     - Enable **#define EEPROM_SETTINGS** in configuration.h for save eeprom data
   - Enable uart mode
     -  Configuration.h: **#define X_DRIVER_TYPE  TMC2208** (TMC2225 and TMC2208 setting method is the same)
@@ -65,14 +65,14 @@ MKS TMC2208 and MKS TMC2225 are used in exactly the same way.The only difference
 
 - Change parameter and save
   - By MKS TS35
-    - Change and save parameter: **Settings** -> **Config** -> **Motor settings** -> **TMC Current settings** or ** TMC Step mode settings**
+    - Change and save parameter: **Settings** -> **Config** -> **Motor settings** -> **TMC Current settings** or **TMC Step mode settings**
 
-  - By LCD12864: 
+  - By LCD12864
     - Change parameter: **Configuration** -> **Advanced Settings** -> **TMC Drivers** 
     - Save parameter: **Configuration** -> **Store Settings**
     - Load parameter: **Configuration** -> **Load Settings**
 
-  - By repetier(Pronterface..):
+  - By repetier(Pronterface..)
     - Send M906 setting current, for example, M906 X500 setting x-axis current is 500ma
     - Send M500 save parameter
     - Send M501 load parameter
