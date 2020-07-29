@@ -23,6 +23,7 @@ MKS TMC2208 and MKS TMC2225 are used in exactly the same way.The only difference
   - **I=Vref**    Default I=**1.25A**
 
 # Uart mode set(take X axis as example)
+## Jumper setting
 - Use a jumper cap to short the SPI / UART side and the third pin. You can also check the silkscreen on the back of the motherboard about the Mode jumper settings
 ```
   TMC UART moder set
@@ -33,49 +34,49 @@ MKS TMC2208 and MKS TMC2225 are used in exactly the same way.The only difference
   MKS TMC2209, MKS TMC2208, MKS TMC225 plug in to use UART mode directly, the driver module does not need flying wires
 ```
 
-- Marlin firmware setting
-  - Nano V2.0 motherboard general setting
-    - Set default_envs = mks_robin_nano35_v2 in platformio.ini file
-    - Set **#define SERIAL_PORT -1** in Configuration.h file
-    - Set **#define SERIAL_PORT_2 3** in Configuration.h file and it use to connect to host
-    - Enable **MKS TS35** display screen
-      - If use mks path nano firmware, you need enable **#define TFT_LITTLE_VGL_UI** and **#define SPI_GRAPHICAL_TFT**
-      - If use marlin2.0.6 firmware, you only need enable **#define TFT_LVGL_UI_SPI**
-    - Enable **#define EEPROM_SETTINGS** in configuration.h for save eeprom data
-  - Enable uart mode
-    -  Configuration.h: **#define X_DRIVER_TYPE  TMC2208** (TMC2225 and TMC2208 setting method is the same)
-  - Set current and microsteps
-    -  Configuration_adv.h: **#define X_CURRENT       800**  (Set current to 800*1.414 ma,peak current=Value*1.414)
-    -  Configuration_adv.h: **#define X_MICROSTEPS    16**  (Set MICROSTEPS, 16 recommended)
-  - Enable low-speed Stealthchop,high-speed Spreadcycle
-    -  Configuration_adv.h: **#define HYBRID_THRESHOLD**            (enable HYBRID_THRESHOLD)
-    -  Configuration_adv.h: **#define X_HYBRID_THRESHOLD     100**  (Set the speed of mode conversion)
-  - Build and update firmware to motherboard
+## Marlin firmware setting
+- Nano V2.0 motherboard general setting
+  - Set default_envs = mks_robin_nano35_v2 in platformio.ini file
+  - Set **#define SERIAL_PORT -1** in Configuration.h file
+  - Set **#define SERIAL_PORT_2 3** in Configuration.h file and it use to connect to host
+  - Enable **MKS TS35** display screen
+    - If use mks path nano firmware, you need enable **#define TFT_LITTLE_VGL_UI** and **#define SPI_GRAPHICAL_TFT**
+    - If use marlin2.0.6 firmware, you only need enable **#define TFT_LVGL_UI_SPI**
+  - Enable **#define EEPROM_SETTINGS** in configuration.h for save eeprom data
+- Enable uart mode
+  -  Configuration.h: **#define X_DRIVER_TYPE  TMC2208** (TMC2225 and TMC2208 setting method is the same)
+- Set current and microsteps
+  -  Configuration_adv.h: **#define X_CURRENT       800**  (Set current to 800*1.414 ma,peak current=Value*1.414)
+  -  Configuration_adv.h: **#define X_MICROSTEPS    16**  (Set MICROSTEPS, 16 recommended)
+- Enable low-speed Stealthchop,high-speed Spreadcycle
+  -  Configuration_adv.h: **#define HYBRID_THRESHOLD**            (enable HYBRID_THRESHOLD)
+  -  Configuration_adv.h: **#define X_HYBRID_THRESHOLD     100**  (Set the speed of mode conversion)
+- Build and update firmware to motherboard
   
-- Uart mode test
-  - You can send to the board  M122 test uart mode is ok or not(need enable **#define TMC_DEBUG** in configuration_adv.h file). If not ok,you will get nothing, if ok, you will get info like this: 
+## Uart mode test
+- You can send to the board  M122 test uart mode is ok or not(need enable **#define TMC_DEBUG** in configuration_adv.h file). If not ok,you will get nothing, if ok, you will get info like this: 
  ```
     Testing X connection... OK
     Testing Y connection... OK
     Testing Z connection... OK
     Testing E connection... OK
   ```
-  - MKS TS35 screen check it
-    - **Settings** -> **Config** -> **Motor settings** -> **TMC Current settings**
+- MKS TS35 screen check it
+  - **Settings** -> **Config** -> **Motor settings** -> **TMC Current settings**
 
-- Change parameter and save
-  - By MKS TS35
-    - Change and save parameter: **Settings** -> **Config** -> **Motor settings** -> **TMC Current settings** or **TMC Step mode settings**
+## Change parameter and save
+- By MKS TS35
+  - Change and save parameter: **Settings** -> **Config** -> **Motor settings** -> **TMC Current settings** or **TMC Step mode settings**
 
-  - By LCD12864
-    - Change parameter: **Configuration** -> **Advanced Settings** -> **TMC Drivers** 
-    - Save parameter: **Configuration** -> **Store Settings**
-    - Load parameter: **Configuration** -> **Load Settings**
+- By LCD12864
+  - Change parameter: **Configuration** -> **Advanced Settings** -> **TMC Drivers** 
+  - Save parameter: **Configuration** -> **Store Settings**
+  - Load parameter: **Configuration** -> **Load Settings**
 
-  - By repetier(Pronterface..)
-    - Send M906 setting current, for example, M906 X500 setting x-axis current is 500ma
-    - Send M500 save parameter
-    - Send M501 load parameter
+- By repetier(Pronterface..)
+  - Send M906 setting current, for example, M906 X500 setting x-axis current is 500ma
+  - Send M500 save parameter
+  - Send M501 load parameter
 
 # Note
 - Board power support DC12-24V input,please make sure that the positive and negative poles of the power supply are correct before powering on. otherwise,  the motherboard may be damaged easily.
