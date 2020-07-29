@@ -32,10 +32,60 @@
       #define EEPROM_AUTO_INIT  // Init EEPROM automatically on any errors.
     #endif
   ```
-  - Set **#define Z_MIN_PROBE_ENDSTOP_INVERTING false**
-  - Set **#define Z_MIN_PROBE_PIN PC4**  use Z-MAX
-  - Set **#define NOZZLE_TO_PROBE_OFFSET { 10, 10, 0 }** 
-  - Set **#define MIN_PROBE_EDGE 10**
+  - Set to true to invert the logic of the probe
+  ```
+    #define Z_MIN_PROBE_ENDSTOP_INVERTING false // Set to true to invert the logic of the probe.
+  ```
+  - Set Z_MIN_PROBE_PIN
+  ```
+    /**
+    * Z_MIN_PROBE_PIN
+    *
+    * Define this pin if the probe is not connected to Z_MIN_PIN.
+    * If not defined the default pin for the selected MOTHERBOARD
+    * will be used. Most of the time the default is what you want.
+    *
+    *  - The simplest option is to use a free endstop connector.
+    *  - Use 5V for powered (usually inductive) sensors.
+    *
+    *  - RAMPS 1.3/1.4 boards may use the 5V, GND, and Aux4->D32 pin:
+    *    - For simple switches connect...
+    *      - normally-closed switches to GND and D32.
+    *      - normally-open switches to 5V and D32.
+    *
+    */
+    #define Z_MIN_PROBE_PIN PC4  //32 // Pin 32 is the RAMPS default
+  ```
+  - Set  NOZZLE_TO_PROBE_OFFSET
+  ```
+    /**
+    * Z Probe to nozzle (X,Y) offset, relative to (0, 0).
+    *
+    * In the following example the X and Y offsets are both positive:
+    *
+    *   #define NOZZLE_TO_PROBE_OFFSET { 10, 10, 0 }
+    *
+    *     +-- BACK ---+
+    *     |           |
+    *   L |    (+) P  | R <-- probe (20,20)
+    *   E |           | I
+    *   F | (-) N (+) | G <-- nozzle (10,10)
+    *   T |           | H
+    *     |    (-)    | T
+    *     |           |
+    *     O-- FRONT --+
+    *   (0,0)
+    *
+    * Specify a Probe position as { X, Y, Z }
+    */
+    #define NOZZLE_TO_PROBE_OFFSET { 10, 10, 0 }  //
+  ```
+  - Set MIN_PROBE_EDGE
+  ```
+    // Most probes should stay away from the edges of the bed, but
+    // with NOZZLE_AS_PROBE this can be negative for a wider probing area.
+    #define MIN_PROBE_EDGE 10
+  ```
 - In configuration_adv.h file
   - Enable it
     ```
@@ -50,9 +100,10 @@
         #define GRID_MAX_POINTS_X 3
         #define GRID_MAX_POINTS_Y GRID_MAX_POINTS_X
     ```
-  - In src -> gcode -> calibrate -> G28.cpp add set_bed_leveling_enabled(true) last
-  
 - In pins_MKS_ROBIN_NANO_V2.h file
   - Set #define SERVO0_PIN  PA8
+
+- In src -> gcode -> calibrate -> G28.cpp add set_bed_leveling_enabled(true) last
+  
 
   
