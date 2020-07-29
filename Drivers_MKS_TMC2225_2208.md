@@ -54,54 +54,11 @@ MKS TMC2208 and MKS TMC2225 are used in exactly the same way.The only difference
   
 - Uart mode test
   - You can send to the board  M122 test uart mode is ok or not(need enable **#define TMC_DEBUG** in configuration_adv.h file). If not ok,you will get nothing, if ok, you will get info like this: 
-  ```
-    		X	Y	Z	E
-Address		0	0	0	0
-Enabled		false	true	false	false
-Set current	600	800	800	800
-RMS current	581	795	795	795
-MAX current	819	1121	1121	1121
-Run current	18/31	25/31	25/31	25/31
-Hold current	9/31	12/31	12/31	12/31
-CS actual	9/31	12/31	12/31	12/31
-PWM scale	11	14	14	14
-vsense		1=.18	1=.18	1=.18	1=.18
-stealthChop	false	true	true	true
-msteps		16	16	16	16
-tstep		max	max	max	max
-PWM thresh.
-[mm/s]
-OT prewarn	false	false	false	false
-off time	3	3	3	3
-blank time	24	24	24	24
-hysteresis
- -end		-1	-1	-1	-1
- -start		1	1	1	1
-Stallguard thrs	0	0	0	0
-DRVSTATUS	X	Y	Z	E
-sg_result	0	0	0	0
-stst
-olb		*
-ola		*
-s2gb
-s2ga
-otpw
-ot
-157C
-150C
-143C
-120C
-s2vsa
-s2vsb
-Driver registers:
-		X	0x80:09:00:C0
-		Y	0xC0:0C:00:00
-		Z	0xC0:0C:00:00
-		E	0xC0:0C:00:00
-Testing X connection... OK
-Testing Y connection... OK
-Testing Z connection... OK
-Testing E connection... OK
+ ```
+    Testing X connection... OK
+    Testing Y connection... OK
+    Testing Z connection... OK
+    Testing E connection... OK
   ```
   - MKS TS35 screen check it
     - **Settings** -> **Config** -> **Motor settings** -> **TMC Current settings**
