@@ -1,4 +1,4 @@
-#Hardware description
+# Hardware description
 ```
 MKS Robin Nano V2
 1 HOT-BED, 2 Hot ends, 1 way PWM FAN, 2 way DC12/24V out
