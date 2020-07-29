@@ -1,5 +1,6 @@
 # Hardware connection
 - 3D TOUCH or BLTOUCH connect to motherboard BLTOUCH interface, you need to pay attention to the 5V, GND S signal sequence
+- About more information, you can refer to [3D Touch bltouch tutorial](https://www.youtube.com/watch?v=r2A0b7XQEaI)
 
 # Marlin config
 - In configuration.h file
@@ -104,6 +105,11 @@
   - Set #define SERVO0_PIN  PA8
 
 - In src -> gcode -> calibrate -> G28.cpp add set_bed_leveling_enabled(true) last
-  
+
+# Note
+- Board power support DC12-24V input,please make sure that the positive and negative poles of the power supply are correct before powering on. otherwise,  the motherboard may be damaged easily.
+- Thank you for using MKS products. If you have any questions during use, please contact us in time and we will work with you to solve it.
+- For more product dynamic information and tutorial materials, you can always follow MKS's Facebook and GitHub and YouTube. Thank you!
+![](https://github.com/makerbase-mks/MKS-Robin-Nano/blob/master/hardware/Image/MKS_FGA.png)
 
   
