@@ -47,32 +47,37 @@ MKS TMC2208 and MKS TMC2225 are used in exactly the same way.The only difference
     - If use mks path nano firmware, you need enable **#define TFT_LITTLE_VGL_UI** and **#define SPI_GRAPHICAL_TFT**
     - If use marlin2.0.6 firmware, you only need enable **#define TFT_LVGL_UI_SPI**
   - Enable **#define EEPROM_SETTINGS** in configuration.h for save eeprom data
+
 - Enable uart mode
   -  Configuration.h: **#define X_DRIVER_TYPE  TMC2208** (TMC2225 and TMC2208 setting method is the same. If you use TMC2209, you need set it is TMC2209)
+
 - Set current and microsteps
   -  Configuration_adv.h: **#define X_CURRENT       800**  (Set current to 800*1.414 ma,peak current=Value*1.414)
   -  Configuration_adv.h: **#define X_MICROSTEPS    16**  (Set MICROSTEPS, 16 recommended)
+
 - Enable low-speed Stealthchop,high-speed Spreadcycle
   -  Configuration_adv.h: **#define HYBRID_THRESHOLD**            (enable HYBRID_THRESHOLD)
   -  Configuration_adv.h: **#define X_HYBRID_THRESHOLD     100**  (Set the speed of mode conversion)
-- SENSORLESS_HOMING function(Suitable for MKS TMC2209)
-  - Motherboard driver ic power select 3.3V and diag jumper connect to endstop signle
-  - Configuration_adv.h file enable SENSORLESS_HOMING and set X_STALL_SENSITIVITY, Y_STALL_SENSITIVITY value
-  ```
-    #define SENSORLESS_HOMING // StallGuard capable drivers only
 
-    #if EITHER(SENSORLESS_HOMING, SENSORLESS_PROBING)
-    // TMC2209: 0...255. TMC2130: -64...63
-    #define X_STALL_SENSITIVITY  8     //TMC2209 is maybe 110-130
-    #define X2_STALL_SENSITIVITY X_STALL_SENSITIVITY
-    #define Y_STALL_SENSITIVITY  8     //TMC2209 is maybe 110-130
-    //#define Z_STALL_SENSITIVITY  8
-    //#define SPI_ENDSTOPS              // TMC2130 only
-    //#define IMPROVE_HOMING_RELIABILITY
-    #endif
-  ```
 - Build and update firmware to motherboard
-  
+
+# SENSORLESS_HOMING function(Suitable for MKS TMC2209)
+- Motherboard driver ic power select 3.3V and diag jumper connect to endstop signle
+- Configuration_adv.h file enable SENSORLESS_HOMING and set X_STALL_SENSITIVITY, Y_STALL_SENSITIVITY value
+```
+  #define SENSORLESS_HOMING // StallGuard capable drivers only
+
+  #if EITHER(SENSORLESS_HOMING, SENSORLESS_PROBING)
+  // TMC2209: 0...255. TMC2130: -64...63
+  #define X_STALL_SENSITIVITY  8     //TMC2209 is maybe 110-130
+  #define X2_STALL_SENSITIVITY X_STALL_SENSITIVITY
+  #define Y_STALL_SENSITIVITY  8     //TMC2209 is maybe 110-130
+  //#define Z_STALL_SENSITIVITY  8
+  //#define SPI_ENDSTOPS              // TMC2130 only
+  //#define IMPROVE_HOMING_RELIABILITY
+  #endif
+```
+
 ## Uart mode test
 - You can send to the board  M122 test uart mode is ok or not(need enable **#define TMC_DEBUG** in configuration_adv.h file). If not ok,you will get nothing, if ok, you will get info like this: 
  ```
