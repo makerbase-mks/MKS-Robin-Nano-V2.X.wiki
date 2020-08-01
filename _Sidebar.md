@@ -5,7 +5,6 @@
 - [Marlin firmware](Marlin_firmware)
 - [Configuring the hardware](Configuring_the_hardware)
   - [Drivers MKS TMC2209/2225/2208](Drivers_MKS_TMC2209_2225_2208)
-  - [Drivers MKS TMC2130](Drivers_MKS_TMC_SPI_mode)
   - [Display MKS TS35](Display_MKS_TS35)
   - [Display LCD12864](Display_LCD12864)
   - [MKS Robin WIFI](MKS_Robin_WIFI)
