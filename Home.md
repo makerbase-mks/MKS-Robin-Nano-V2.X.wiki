@@ -15,7 +15,7 @@
   - [Comparison Nano V1.x](Comparison)
 - [Marlin firmware](Marlin_firmware)
 - Configuring the hardware
-  - MKS TMC2209/2225/2208](Drivers_MKS_TMC2209_2225_2208)
+  - [MKS TMC2209/2225/2208](Drivers_MKS_TMC2209_2225_2208)
   - [MKS TS35](Display_MKS_TS35)
   - [LCD12864](Display_LCD12864)
   - [MKS Robin WIFI](MKS_Robin_WIFI)
