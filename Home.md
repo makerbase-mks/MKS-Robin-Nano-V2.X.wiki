@@ -15,13 +15,13 @@
   - [Comparison Nano V1.x](Comparison)
 - [Marlin firmware](Marlin_firmware)
 - Configuring the hardware
-  - [Drivers MKS TMC2209/2225/2208](Drivers_MKS_TMC2209_2225_2208)
-  - [Display MKS TS35](Display_MKS_TS35)
-  - [Display LCD12864](Display_LCD12864)
-  - [MKS Robin WIFI](MKS_Robin_WIFI)
-  - [Auto Bed Leveling Sensor 3D Touch](3D_TOUCH)
-  - [Auto power off MKS PWC](MKS_PWC)
-  - [Power off protect the model MKS UPS](MKS_UPS)
-  - [Material detection module MKS FES](MKS_FES)
+  - MKS TMC2209/2225/2208](Drivers_MKS_TMC2209_2225_2208)
+  - [MKS TS35](Display_MKS_TS35)
+  - [LCD12864](Display_LCD12864)
+  - [WIFI](MKS_Robin_WIFI)
+  - [3D Touch](3D_TOUCH)
+  - [MKS PWC](MKS_PWC)
+  - [MKS UPS](MKS_UPS)
+  - [MKS FES](MKS_FES)
 - Video Tutorials
 - FAQ
