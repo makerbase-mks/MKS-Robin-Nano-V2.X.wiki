@@ -8,8 +8,6 @@
 # Video Tutorials
 - If display is LCD12864. It can be referred to [LCD12864 3dtouch](https://www.youtube.com/watch?v=r2A0b7XQEaI)
 
-- If display is MKS TFT35. It can be referred to [MKS TFT35 3dtouch](https://www.youtube.com/watch?v=CB1x841_WYo)
-
 # Measure probe to nozzle offset
 - Refer to video tutorials for measurement method
 
