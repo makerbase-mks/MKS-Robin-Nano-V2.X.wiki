@@ -2,6 +2,21 @@
 - 3D TOUCH or BLTOUCH connect to motherboard BLTOUCH interface, you need to pay attention to the 5V, GND S signal sequence
 - About more information, you can refer to [3D Touch bltouch tutorial](https://www.youtube.com/watch?v=r2A0b7XQEaI)
 
+# How to buy
+- 3D Touch on Aliexpress  [3D Touch](https://www.aliexpress.com/item/32890485972.html)
+
+# Video Tutorials
+- If display is LCD12864. It can be referred to [LCD12864 3dtouch](https://www.youtube.com/watch?v=r2A0b7XQEaI)
+
+- If display is MKS TFT35. It can be referred to [MKS TFT35 3dtouch](https://www.youtube.com/watch?v=CB1x841_WYo)
+
+# Measure probe to nozzle offset
+- Refer to video tutorials for measurement method
+
+- The position of the probe in the coordinate system with the nozzle as the origin
+
+- Z value shall be accurate, and can be adjustment by z-offset
+
 # Marlin config
 - In configuration.h file
   - Set Probe Type is BLTOUCH
