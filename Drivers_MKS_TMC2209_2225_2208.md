@@ -11,13 +11,12 @@ MKS TMC2208 and MKS TMC2225 are used in exactly the same way.The only difference
 - MKS TMC2208/TMC2225/TMC2209 MICROSTEP
   ```
           MKS TMC2208                      MKS TMC2225                     MKS TMC2209
-  MS1 | MS2 | Microstep Setting    MS1 | MS2 | Microstep Setting    MS1 | MS2 | Microstep Setting
+  M0  | M1  | Microstep Setting    M0  | M1  | Microstep Setting    M0  | M1  | Microstep Setting
   GND | GND | 8 microsteps         GND | GND | 4 microsteps         GND | GND | 8 microsteps
   VCC | GND | 2 microsteps         VCC | GND | 8 microsteps         VCC | GND | 32 microsteps
   GND | VCC | 4 microsteps         GND | VCC | 16 microsteps        GND | VCC | 64 microsteps
   VCC | VCC | 16 microsteps        VCC | VCC | 32 microsteps        VCC | VCC | 16 microsteps
   GND = Jumpers open               VCC = Jumpeers connection
-  MS1 = motherboard M0             MS2 = motherboard M1
   ```
 - Driver current regulation
   - Suitable for MKS TMC2209, MKS TMC2225, MKS TMC2208
