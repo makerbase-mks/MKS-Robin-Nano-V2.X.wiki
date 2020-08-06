@@ -18,12 +18,12 @@
 
 # Connect motherboard
 - 3D Touch work with z-axis endstop:
-  - 3D TOUCH's 3PIN connect to servo interface
-  - 3D TOUCH's 2PIN connect to probe interface
+  - 3D TOUCH's 3PIN connect to Bltouch interface
+  - 3D TOUCH's 2PIN connect to Z+ interface
 
 - 3D Touch replace z-axis endstop:
-  - 3D TOUCH's 3PIN connect to servo interface
-  - 3D TOUCH's 2PIN connect to Z endestop interface
+  - 3D TOUCH's 3PIN connect to Bltouch interface
+  - 3D TOUCH's 2PIN connect to Z- endestop interface
 
 # Firmware setting
 - 1.Enable BLTOUCH for 3D Touch
