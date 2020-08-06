@@ -8,6 +8,7 @@
 # Video Tutorials
 - If display is LCD12864. It can be referred to [LCD12864 3dtouch](https://www.youtube.com/watch?v=r2A0b7XQEaI)
 
+
 # Measure probe to nozzle offset
 - Refer to video tutorials for measurement method
 
@@ -15,114 +16,74 @@
 
 - Z value shall be accurate, and can be adjustment by z-offset
 
-# Marlin config
-- In configuration.h file
-  - Set Probe Type is BLTOUCH
-  ```
-    /**
-       * The BLTouch probe uses a Hall effect sensor and emulates a servo.
-    */
-    #define BLTOUCH
-  ```
-  - Set Bed Leveling is AUTO_BED_LEVELING_BILINEAR
-  ```
-    //#define AUTO_BED_LEVELING_3POINT
-    //#define AUTO_BED_LEVELING_LINEAR
-    #define AUTO_BED_LEVELING_BILINEAR
-    //#define AUTO_BED_LEVELING_UBL
-    //#define MESH_BED_LEVELING
-  ```
-  - Set Number of servos
-  ```
-    #define NUM_SERVOS 1 // Servo index starts with 0 for M280 command
-  ```
-  - Enable  EEPROM_SETTINGS or save eeprom data
-  ```
-    #define EEPROM_SETTINGS     // Persistent storage with M500 and M501
-    //#define DISABLE_M503        // Saves ~2700 bytes of PROGMEM. Disable for release!
-    #define EEPROM_CHITCHAT       // Give feedback on EEPROM commands. Disable to save PROGMEM.
-    #define EEPROM_BOOT_SILENT    // Keep M503 quiet and only give errors during first load
-    #if ENABLED(EEPROM_SETTINGS)
-      #define EEPROM_AUTO_INIT  // Init EEPROM automatically on any errors.
+# Connect motherboard
+- 3D Touch work with z-axis endstop:
+  - 3D TOUCH's 3PIN connect to servo interface
+  - 3D TOUCH's 2PIN connect to probe interface
+
+- 3D Touch replace z-axis endstop:
+  - 3D TOUCH's 3PIN connect to servo interface
+  - 3D TOUCH's 2PIN connect to Z endestop interface
+
+# Firmware setting
+- 1.Enable BLTOUCH for 3D Touch
+    -  Configuration.h： #define BLTOUCH
+
+- 2.Enable  AUTO_BED_LEVELING_BILINEAR
+    -  Configuration.h： #define AUTO_BED_LEVELING_BILINEAR
+
+- 3.Enable and set SERVOS number
+    -  Configuration.h： #define NUM_SERVOS 1 
+
+- 4.Set pin port for servos
+    -  pins_MKS_ROBIN_NANO_V2.h： #define SERVO0_PIN          PA8
+
+- 5.Enable  EEPROM_SETTINGS for store parameters 
+    -  Configuration.h：  #define EEPROM_SETTINGS  
+
+- 6.Set endstop inverting type for 3D touch
+    -  Configuration.h： #define Z_MIN_PROBE_ENDSTOP_INVERTING false
+
+- 7.Set pin port of 3D touch connection
+    -  Configuration.h：#define Z_MIN_PROBE_PIN PC4 //Z-MAX
+
+- 8.Set probe to nozzle offset to measurement before
+    -  Configuration.h：#define NOZZLE_TO_PROBE_OFFSET { 10, 10, 0 } //Measure probe to nozzle offset
+
+- 9.Set distance between probe and the edge of the hotbed to prevent the probe from exceeding the hotbed
+    -  Configuration.h：#define MIN_PROBE_EDGE 10
+
+- 10.Enable leveling range
+    -  Configuration_adv.h
+    ```
+    #if PROBE_SELECTED && !IS_KINEMATIC
+      #define MIN_PROBE_EDGE_LEFT MIN_PROBE_EDGE
+      #define MIN_PROBE_EDGE_RIGHT MIN_PROBE_EDGE
+      #define MIN_PROBE_EDGE_FRONT MIN_PROBE_EDGE
+      #define MIN_PROBE_EDGE_BACK MIN_PROBE_EDGE
     #endif
-  ```
-  - Set to true to invert the logic of the probe
-  ```
-    #define Z_MIN_PROBE_ENDSTOP_INVERTING false // Set to true to invert the logic of the probe.
-  ```
-  - Set Z_MIN_PROBE_PIN
-  ```
-    /**
-    * Z_MIN_PROBE_PIN
-    *
-    * Define this pin if the probe is not connected to Z_MIN_PIN.
-    * If not defined the default pin for the selected MOTHERBOARD
-    * will be used. Most of the time the default is what you want.
-    *
-    *  - The simplest option is to use a free endstop connector.
-    *  - Use 5V for powered (usually inductive) sensors.
-    *
-    *  - RAMPS 1.3/1.4 boards may use the 5V, GND, and Aux4->D32 pin:
-    *    - For simple switches connect...
-    *      - normally-closed switches to GND and D32.
-    *      - normally-open switches to 5V and D32.
-    *
-    */
-    #define Z_MIN_PROBE_PIN PC4  //32 // Pin 32 is the RAMPS default
-  ```
-  - Set  NOZZLE_TO_PROBE_OFFSET
-  ```
-    /**
-    * Z Probe to nozzle (X,Y) offset, relative to (0, 0).
-    *
-    * In the following example the X and Y offsets are both positive:
-    *
-    *   #define NOZZLE_TO_PROBE_OFFSET { 10, 10, 0 }
-    *
-    *     +-- BACK ---+
-    *     |           |
-    *   L |    (+) P  | R <-- probe (20,20)
-    *   E |           | I
-    *   F | (-) N (+) | G <-- nozzle (10,10)
-    *   T |           | H
-    *     |    (-)    | T
-    *     |           |
-    *     O-- FRONT --+
-    *   (0,0)
-    *
-    * Specify a Probe position as { X, Y, Z }
-    */
-    #define NOZZLE_TO_PROBE_OFFSET { 10, 10, 0 }  //
-  ```
-  - Set MIN_PROBE_EDGE
-  ```
-    // Most probes should stay away from the edges of the bed, but
-    // with NOZZLE_AS_PROBE this can be negative for a wider probing area.
-    #define MIN_PROBE_EDGE 10
-  ```
-- In configuration_adv.h file
-  - Enable it
     ```
-        #define MIN_PROBE_EDGE_LEFT MIN_PROBE_EDGE
-        #define MIN_PROBE_EDGE_RIGHT MIN_PROBE_EDGE
-        #define MIN_PROBE_EDGE_FRONT MIN_PROBE_EDGE
-        #define MIN_PROBE_EDGE_BACK MIN_PROBE_EDGE
-    ```
-  - Set the number of grid points per dimension. 
-    ```
-        // Set the number of grid points per dimension.
-        #define GRID_MAX_POINTS_X 3
-        #define GRID_MAX_POINTS_Y GRID_MAX_POINTS_X
-    ```
-- In pins_MKS_ROBIN_NANO_V2.h file
-  - Set #define SERVO0_PIN  PA8
 
-- In src -> gcode -> calibrate -> G28.cpp add set_bed_leveling_enabled(true) last
+- 11.Set the number of grid points 3*3 
+    -  Configuration.h：#define GRID_MAX_POINTS_X 3
+- 12.Add  "**set_bed_leveling_enabled(true);**" at the end of file:"**src -> gcode -> calibrate -> G28.cpp**" 
 
-# Note
-- Board power support DC12-24V input,please make sure that the positive and negative poles of the power supply are correct before powering on. otherwise,  the motherboard may be damaged easily.
-- Thank you for using MKS products. If you have any questions during use, please contact us in time and we will work with you to solve it.
-- For more product dynamic information and tutorial materials, you can always follow MKS's Facebook and GitHub and YouTube. Thank you!
-![](https://github.com/makerbase-mks/MKS-Robin-Nano/blob/master/hardware/Image/MKS_FGA.png)
+# 3D Touch replace z-axis endstop
+-  According to the "3D Touch replace z-axis endstop" requirements Connect motherboard
 
-  
+-  Firmware setting(after normal firmware setting)
+   - Configuration.h 
+      -  Enable: #define Z_MIN_PROBE_USES_Z_MIN_ENDSTOP_PIN
+      -  Enable: #define Z_SAFE_HOMING
+      -  Disable: //#define Z_MIN_PROBE_PIN PC4   //Z-MAX
+
+# Adjust Z offset
+-  Z offset is required accurate,the measured value may not be accurate enough, so Z offset adjustment is needed
+-  If the distance between nozzle and hotbed is too large, Z offset (negative) need increase, such as: - 0.68 -- > - 1.25
+-  If the distance between nozzle and hotbed is too small, Z offset (negative) needs to be reduced
+-  After adjustment, store settings, load settings ,and test again
+-  Test several times to ensure that the value of Z offset is appropriate
+
+# How to use it
+-  After a successful autolevel, save  parameters, no need level again
+-  After using for a period of time, if there is a leveling problem, can be autolevel and save parameters again
