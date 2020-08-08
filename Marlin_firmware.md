@@ -21,8 +21,8 @@ You can directly configure the firmware with the desired parameters from your br
 - IF you download official marlin,you need change parameters suitable for MKS Robin Nano V2 board:
     - platformio.ini： "default_envs = **mks_robin_nano35**"
     - Configuration.h: "#define MOTHERBOARD **BOARD_MKS_ROBIN_NANO_V2**"
-    - Configuration.h: "#define SERIAL_PORT **-1**" 
-    - Configuration.h: "#define SERIAL_PORT_2 **3**" // for communication with USB
+    - Configuration.h: "#define SERIAL_PORT **3**" // for communication with USB
+    - Configuration.h: "#define SERIAL_PORT_2 **-1**" 
     - Configuration.h: "#define TFT_LVGL_UI_SPI" for MKS TS35 display
 
 - IF you download the version from MKS path
