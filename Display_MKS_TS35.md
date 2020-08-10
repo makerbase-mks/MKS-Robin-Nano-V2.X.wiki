@@ -12,7 +12,7 @@
 
   - Set #define SERIAL_PORT_2 3 in Configuration.h file for connect to host
 
-- MKS Robin Nano V2 **upscaled MKS UI** for MKS TS35
+- Marlin **upscaled MKS UI** for MKS TS35 with Nano V2
 
   - If you download https://github.com/makerbase-mks/Mks-Robin-Nano-Marlin2.0-Firmware marlin firmware, you need setting it for TS35 screen
 
@@ -28,7 +28,7 @@
 
     - Copy **Robin_nano35.bin** file and **assets folder** to TF card, reset motherboard. [path:.pio\build\mks_robin_nano35]
 
-- MKS Robin Nano V2 **upscaled 128x64 Marlin UI** for MKS TS35
+- Marlin bugfix 2.0.x **upscaled 128x64 Marlin UI** for MKS TS35 with Nano V2
 
   - **The latest released version marlin bugfix2.0.x supports this function** [click here downloand](https://codeload.github.com/MarlinFirmware/Marlin/zip/bugfix-2.0.x)
 
@@ -38,7 +38,7 @@
 
   - Copy **Robin_nano35.bin** file to TF card, reset motherboard. [path:.pio\build\mks_robin_nano35]
 
-- MKS Robin Nano V2 **upscaled Color Marlin UI with standard menu system** for MKS TS35
+- Marlin bugfix 2.0.x **upscaled Color Marlin UI with standard menu system** for MKS TS35 with Nano V2
 
   - **The latest released version marlin bugfix2.0.x supports this function** [click here downloand](https://codeload.github.com/MarlinFirmware/Marlin/zip/bugfix-2.0.x)
 
