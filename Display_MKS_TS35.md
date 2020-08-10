@@ -12,22 +12,22 @@
   - If you download https://github.com/makerbase-mks/Mks-Robin-Nano-Marlin2.0-Firmware marlin firmware, you need setting it for TS35 screen
     - Configuration.h file : enable **#define TFT_LITTLE_VGL_UI**
     - Configuration.h file : enable **#define SPI_GRAPHICAL_TFT**
-    - Copy Robin_nano35.bin file to TF card, reset motherboard. [path:.pio\build\mks_robin_nano35]
+    - Copy **Robin_nano35.bin** file to TF card, reset motherboard. [path:.pio\build\mks_robin_nano35]
 
   - If you download [marlin2.0.6](https://codeload.github.com/MarlinFirmware/Marlin/zip/2.0.6) you need setting it for TS35 screen
     - Configuration.h file : enable **#define TFT_LVGL_UI_SPI**
-    - Copy Robin_nano35.bin file and assets folder to TF card, reset motherboard. [path:.pio\build\mks_robin_nano35]
+    - Copy **Robin_nano35.bin** file and **assets folder** to TF card, reset motherboard. [path:.pio\build\mks_robin_nano35]
 
 - MKS Robin Nano V2 **upscaled 128x64 Marlin UI** for MKS TS35
   - **The latest released version marlin bugfix2.0.x supports this function** [click here downloand](https://codeload.github.com/MarlinFirmware/Marlin/zip/bugfix-2.0.x)
   - Configuration.h file : enable **#define FSMC_GRAPHICAL_TFT**
   - Configuration.h file : enable **#define TOUCH_SCREEN**
-  - Copy Robin_nano35.bin file to TF card, reset motherboard. [path:.pio\build\mks_robin_nano35]
+  - Copy **Robin_nano35.bin** file to TF card, reset motherboard. [path:.pio\build\mks_robin_nano35]
 
 - MKS Robin Nano V2 **upscaled Color Marlin UI with standard menu system** for MKS TS35
   - **The latest released version marlin bugfix2.0.x supports this function** [click here downloand](https://codeload.github.com/MarlinFirmware/Marlin/zip/bugfix-2.0.x)
   - Configuration.h file : enable **#define TFT_480x320_SPI**
   - Configuration.h file : enable **#define TOUCH_SCREEN**
-  - Copy Robin_nano35.bin file to TF card, reset motherboard. [path:.pio\build\mks_robin_nano35]
+  - Copy **Robin_nano35.bin** file to TF card, reset motherboard. [path:.pio\build\mks_robin_nano35]
 
 
