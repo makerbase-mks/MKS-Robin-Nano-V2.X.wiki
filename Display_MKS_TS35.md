@@ -26,6 +26,8 @@
 
   - Copy **Robin_nano35.bin** file and **assets folder** to TF card, reset motherboard. [path:.pio\build\mks_robin_nano35]
 
+- [TFT_LVGL_UI_SPI effect picture](https://github.com/makerbase-mks/MKS-Robin-Nano-V2/blob/master/hardware/Image-V2/MKS_Robin_Nano_V2_TFT_LVGL_UI_SPI.jpg)
+
 ## Marlin bugfix 2.0.x **upscaled 128x64 Marlin UI** for MKS TS35 with Nano V2
 
 - **The latest released version marlin bugfix2.0.x supports this function** [click here downloand](https://codeload.github.com/MarlinFirmware/Marlin/zip/bugfix-2.0.x)
@@ -36,6 +38,8 @@
 
 - Copy **Robin_nano35.bin** file to TF card, reset motherboard. [path:.pio\build\mks_robin_nano35]
 
+- [SPI_GRAPHICAL_TFT effect picture](https://github.com/makerbase-mks/MKS-Robin-Nano-V2/blob/master/hardware/Image-V2/MKS_Robin_Nano_V2_SPI_GRAPHICAL_TFT.jpg)
+
 ## Marlin bugfix 2.0.x **upscaled Color Marlin UI with standard menu system** for MKS TS35 with Nano V2
 
 - **The latest released version marlin bugfix2.0.x supports this function** [click here downloand](https://codeload.github.com/MarlinFirmware/Marlin/zip/bugfix-2.0.x)
@@ -45,3 +49,5 @@
 - Configuration.h file : enable **#define TOUCH_SCREEN**
 
 - Copy **Robin_nano35.bin** file to TF card, reset motherboard. [path:.pio\build\mks_robin_nano35]
+
+- [TFT_480x320_SPI effect picture](https://github.com/makerbase-mks/MKS-Robin-Nano-V2/blob/master/hardware/Image-V2/MKS_Robin_Nano_V2_TFT_480x320_SPI.jpg)
