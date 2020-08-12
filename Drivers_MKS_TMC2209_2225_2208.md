@@ -39,12 +39,17 @@ MKS TMC2208 and MKS TMC2225 are used in exactly the same way.The only difference
 
 ## Marlin firmware setting
 - Nano V2.0 motherboard general setting
+
   - Set default_envs = mks_robin_nano35_v2 in platformio.ini file
+
   - Set **#define SERIAL_PORT -1** in Configuration.h file
+
   - Set **#define SERIAL_PORT_2 3** in Configuration.h file and it use to connect to host
+
   - Enable **MKS TS35** display screen
-    - If use mks path nano firmware, you need enable **#define TFT_LITTLE_VGL_UI** and **#define SPI_GRAPHICAL_TFT**
-    - If use marlin2.0.6 firmware, you only need enable **#define TFT_LVGL_UI_SPI**
+
+    - Configuration.h file: Enable  **#define TFT_LVGL_UI_SPI**
+
   - Enable **#define EEPROM_SETTINGS** in configuration.h for save eeprom data
 
 - Enable uart mode
