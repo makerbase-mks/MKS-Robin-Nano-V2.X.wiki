@@ -46,11 +46,9 @@ MKS TMC2208 and MKS TMC2225 are used in exactly the same way.The only difference
 
   - Set **#define SERIAL_PORT_2 3** in Configuration.h file and it use to connect to host
 
-  - Enable **MKS TS35** display screen
+  - Enable **#define TFT_LVGL_UI_SPI** in Configuration.h file for MKS TS35 display screen
 
-    - Configuration.h file: Enable  **#define TFT_LVGL_UI_SPI**
-
-  - Enable **#define EEPROM_SETTINGS** in configuration.h for save eeprom data
+  - Enable **#define EEPROM_SETTINGS** in Configuration.h file for save eeprom data
 
 - Enable uart mode
   -  Configuration.h: **#define X_DRIVER_TYPE  TMC2208** (TMC2225 and TMC2208 setting method is the same. If you use TMC2209, you need set it is TMC2209)
