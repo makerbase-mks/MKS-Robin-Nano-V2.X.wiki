@@ -6,11 +6,11 @@
 
 - Nano V2.0 motherboard general setting
 
-  - Set default_envs = mks_robin_nano35 in platformio.ini file
+  - Set **default_envs = mks_robin_nano35** in platformio.ini file
 
-  - Set #define SERIAL_PORT -1 in Configuration.h file
+  - Set **#define SERIAL_PORT -1** in Configuration.h file
 
-  - Set #define SERIAL_PORT_2 3 in Configuration.h file for connect to host
+  - Set **#define SERIAL_PORT_2 3** in Configuration.h file for connect to host
 
 - Marlin **upscaled MKS UI** for MKS TS35 with Nano V2
 
