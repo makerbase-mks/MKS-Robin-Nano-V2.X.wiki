@@ -6,7 +6,7 @@
 
 - Nano V2.0 motherboard general setting
 
-  - Set default_envs = mks_robin_nano35_v2 in platformio.ini file
+  - Set default_envs = mks_robin_nano35 in platformio.ini file
 
   - Set #define SERIAL_PORT -1 in Configuration.h file
 
@@ -16,9 +16,7 @@
 
   - If you download https://github.com/makerbase-mks/Mks-Robin-Nano-Marlin2.0-Firmware marlin firmware, you need setting it for TS35 screen
 
-    - Configuration.h file : enable **#define TFT_LITTLE_VGL_UI**
-
-    - Configuration.h file : enable **#define SPI_GRAPHICAL_TFT**
+    - Configuration.h file : enable **#define TFT_LVGL_UI_SPI**
 
     - Copy **Robin_nano35.bin** file to TF card, reset motherboard. [path:.pio\build\mks_robin_nano35]
 
