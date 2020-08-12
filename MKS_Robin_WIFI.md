@@ -4,7 +4,7 @@
 # Video Tutorials
 
 # Motherboard connect
-- MKS Robin WIFI connect to MKS Robin Nnao V2 by WIIF interface
+- MKS Robin WIFI connect to MKS Robin Nnao V2 by WIFI interface
 
 # Connect network
 - Tips: **MKS Robin WIFI has uploaded firmware on the factory, so you need't update the firmware again**
