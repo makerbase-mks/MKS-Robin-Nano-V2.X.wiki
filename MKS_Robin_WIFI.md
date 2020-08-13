@@ -35,6 +35,6 @@
 # Test Wi-Fi
 - Connect Wi-Fi IP by Web
 
-- We can update gcode file to MKS Robin Nano V2 motherboard TF card by web with Wi-Fi
+- **This firmware version does not currently support file transfer**. We will add the function of transferring gcode file by WIfi In the future
 
   
