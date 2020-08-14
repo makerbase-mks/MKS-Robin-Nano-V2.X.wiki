@@ -2,7 +2,7 @@
 - Download MKS-Robin-Nano-Marlin2.0-Firmware
 ![1_DOWNLOAD_FIRMWARE](https://github.com/makerbase-mks/MKS-Robin-Nano-V2/blob/master/hardware/Image-V2/1_DOWNLOAD_FIRMWARE.png)
 
-- Set default_envs = mks_robin_nano35_v2 in platformio.ini file
+- Set default_envs = mks_robin_nano35 in platformio.ini file
 ![2_SET_ENVS_PLATFORMIO](https://github.com/makerbase-mks/MKS-Robin-Nano-V2/blob/master/hardware/Image-V2/2_SET_ENVS_PLATFORMIO.png)
 
 - Set SERIAL_PORT and SERIAL_PORT_2 and MOTHERBOARD
