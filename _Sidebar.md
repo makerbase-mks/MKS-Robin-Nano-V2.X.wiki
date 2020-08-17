@@ -13,4 +13,5 @@
   - [MKS UPS](MKS_UPS)
   - [MKS FES](MKS_FES)
 - [Video Tutorials](Video_Tutorials)
-- [FAQ](FAQ)
+- FAQ
+  - [About the white screen problem after the motherboard update firmware](TS35_white_screen_problem)
