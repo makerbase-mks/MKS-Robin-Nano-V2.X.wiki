@@ -15,7 +15,7 @@ Motor Driver mode       STEP/DIR                                   STEP/DIR,TMC-
 On board EEPROM         2KB                                        4KB                          
 ——————————————————————————————————————————————————————————————————————————————————————————————
 ```
-## Firmware                
+## Firmware support                       
 MKS Robin Nano V1.x can support MKS Robin Nano Firmware, which is developed by makerbase. MKS Robin Nano Firmware runs well, however, if you want to modify the source code, you should use the IAR Embedded Workbench, which is not free software. So Makerbase tried to make the board to runs with Marlin2.x, and Robin Nano V2.0 comes out. Meanwhile, Makerbase introduces LVGL to Marlin, an open source, very friendly TFT graphics library. With the joint efforts of community developers, this set of marlin2.0 code is also compatible with Robin Nano V1.x.
 
 ## LCD Type and Interface
