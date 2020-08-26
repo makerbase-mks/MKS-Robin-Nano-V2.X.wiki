@@ -22,7 +22,7 @@ MKS Robin Nano V1.x can support MKS Robin Nano Firmware, which is developed by m
 
 ## LCD Type and Interface
 ### For TFT LCD
-As you will find that Robin Nano V2 supports the uart/spi mode for TMC-Series drivers, which maks the pins of STM32 not enough for FSMC interface for TFT LCD, Robin Nano V2 uses spi interface to drive the TFT LCD. Yes, the speed of SPI is slower than FSMC, but thanks for the help of Victor, Who optimized the graphics display, the current screen refresh feels very good.
+As you will find that Robin Nano V2 supports the uart/spi mode for TMC-Series drivers, which maks the pins of STM32 not enough for FSMC interface for TFT LCD, Robin Nano V2 uses spi interface to drive the TFT LCD. Yes, the speed of SPI is slower than FSMC, but thanks for the help of Victor, Who optimized the graphics display, the current screen refresh feels very good. By the way, the size of MKS TS35 is longer than the MKS Robin TFT35, but the fixed holes are compatible.
 ### For LCD12864 and LCD2004
 Besides, Robin Nano V2.0 can also drive the LCD12864 and LCD2004. Actually, the interface shared the same one of TFT interface, you can easily change the LCD type by modiying the configuration.h of Marlin.
 
