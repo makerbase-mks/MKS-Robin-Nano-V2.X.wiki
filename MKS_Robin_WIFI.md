@@ -7,7 +7,7 @@
 
 - You just need to settings the following
 
-  - Set default_envs = mks_robin_nano35_v2 in platformio.ini file
+  - Set default_envs = mks_robin_nano35 in platformio.ini file
 
   - Set **#define SERIAL_PORT -1** in Configuration.h file
 
