@@ -26,15 +26,11 @@ You can directly configure the firmware with the desired parameters from your br
     - Configuration.h: "#define TFT_LVGL_UI_SPI" for MKS TS35 display
 
 - IF you download the version from MKS path
-    - platformio.ini： "default_envs = **mks_robin_nano35**"
-    - Configuration.h: "#define MOTHERBOARD **BOARD_MKS_ROBIN_NANO_V2**"
-    - Configuration.h: "#define SERIAL_PORT **-1**" 
-    - Configuration.h: "#define SERIAL_PORT_2 **3**" // for communication with USB
-    - Configuration.h: Enable "#define TFT_LVGL_UI_SPI" for MKS TS35 display
+    - You needn't change it, you can compile it directly.
 
 - You can configure the firmware with the desired parameters, [Reference documents](https://marlinfw.org/docs/configuration/configuration.html)
 
 # Update marlin firmware
-- After compile marlin firmware, copy "**Robin_nano35.bin**" file to root directory of TF card [from: Marlin -> .pio - > build -> mks_robin_nano35]
+- After compile marlin firmware, copy "**Robin_nano35.bin**" file and **assets** folder to root directory of TF card [from: Marlin -> .pio - > build -> mks_robin_nano35]
 
 - Reset or repower on update firmware
