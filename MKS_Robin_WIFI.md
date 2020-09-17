@@ -3,19 +3,11 @@
 
 # Marlin firmware
 
-- You need download MKS path firmware: https://github.com/makerbase-mks/Mks-Robin-Nano-Marlin2.0-Firmware , ofical marlin have not this wifi function temporarily, We will submit this feature to marlin.
+- You need download MKS path latest firmware: https://github.com/makerbase-mks/Mks-Robin-Nano-Marlin2.0-Firmware , ofical marlin have not this wifi function temporarily, We will submit this feature to marlin.
 
-- You just need to settings the following
+  - Enable Robin Wifi
 
-  - Set default_envs = mks_robin_nano35 in platformio.ini file
-
-  - Set **#define SERIAL_PORT -1** in Configuration.h file
-
-  - Set **#define SERIAL_PORT_2 3** in Configuration.h file and it use to connect to host
-
-  - Enable **#define TFT_LVGL_UI_SPI** in Configuration.h file for MKS TS35 display screen
-
-- Copy **Robin_nano35.bin** file and **asset folder** to TF card, reset or repower on and update firmware
+    - tft_lvgl_configuration.h : #define USE_WIFI_FUNCTION 1
 
 # Motherboard connect
 - MKS Robin WIFI connect to MKS Robin Nnao V2 by WIFI interface
