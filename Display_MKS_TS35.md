@@ -17,7 +17,7 @@
 
 
   - 128x64 Marlin UI
-    - Configuration.h file : enable **#define FSMC_GRAPHICAL_TFT**
+    - Configuration.h file : enable **#define SPI_GRAPHICAL_TFT**
 
     - Configuration.h file : enable **#define TOUCH_SCREEN**
 
