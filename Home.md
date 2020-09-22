@@ -24,4 +24,5 @@
   - [MKS UPS](MKS_UPS)
   - [MKS FES](MKS_FES)
 - Video Tutorials
+- [Edward Braiman's Video](Edward_Tutorials)
 - FAQ
