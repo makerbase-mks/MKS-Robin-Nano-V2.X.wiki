@@ -1,6 +1,3 @@
-# How to buy
-  - MKS TS35 on Aliexpress [MKS TS35](https://fr.aliexpress.com/item/1005001446396197.html)
-
 # Motherboard connect
   - MKS TS35 connect to MKS Robin Nano V2 motherboard by EXP1,EXP2
 
