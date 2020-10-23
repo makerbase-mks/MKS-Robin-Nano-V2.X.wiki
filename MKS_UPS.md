@@ -19,7 +19,7 @@
 - MKS UPS12V DC12V interface connect to DC12V power, MKS UPS24V DC24V interface connect DC24V power
 - MKS UPS signle out connect to **PW_DET**
 
-# MKS SGEN_L Firmware setting
+# Firmware setting
 - Configuration_adv.h：
   - Enable #define POWER_LOSS_RECOVERY
   - Set #define PLR_ENABLED_DEFAULT      true
