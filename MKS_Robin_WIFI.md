@@ -27,6 +27,6 @@
 # Test Wi-Fi
 - Connect Wi-Fi IP by Web
 
-- **This firmware version does not currently support file transfer**. We will add the function of transferring gcode file by WIfi In the future
+- Can transfer gcode files to TF card via wifi
 
   
