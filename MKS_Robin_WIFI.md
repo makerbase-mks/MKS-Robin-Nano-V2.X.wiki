@@ -25,7 +25,7 @@ If it is the first time you use the wifi module( or you change the network envir
    * The wifi has connected to a router and  get its IP, or the wifi is on the AP mode. Actually, when you use the module at the first time, the wifi will automatically make itself to be AP mode, namely "mkswifixxxx", and its IP is 192.168.4.1.
    * The browser of device(Your mobile phone or PC) should be at the same LAN with the wifi module(if the wifi is on AP mode, just connect your device to the AP).
    
-Just access the wifi module using the IP address of the module, and you will see the config page, enter the router information and wait for finish.
+    Just access the wifi module using the IP address of the module, and you will see the config page, enter the router information and wait for finish.
 
 # Applications
 After config, you can use the following applications of the wifi module:
