@@ -15,7 +15,7 @@ The wifi module has the factory firmware burned by default. You can check whethe
 Update the latest firmware: [https://github.com/makerbase-mks/Mks-Robin-Nano-Marlin2.0-Firmware](https://github.com/makerbase-mks/Mks-Robin-Nano-Marlin2.0-Firmware) (The current official marlin version still does not contain this part of the function, but we will submit it as soon as possible.)
 
 ## Enable Robin Wifi
-Open the config option "#define USE_WIFI_FUNCTION 1" on the file of "Marlin/src/lcd/extui/lib/mks_ui/tft_lvgl_configuration.h", the wifi function will be enabled.
+Open the config option "#define USE_WIFI_FUNCTION 1" on the file of "configuration.h", the wifi function will be enabled(Actually it is enable by default).
 
 # Config the network
 If it is the first time you use the wifi module( or you change the network environment), you should config your router information first. There are 3 methods to config:
