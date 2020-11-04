@@ -27,8 +27,8 @@ If it is the first time you use the wifi module( or you change the network envir
    
 Just access the wifi module using the IP address of the module, and you will see the config page, enter the router information and wait for finish.
 
-# Features
-After config, you can use the following features of the wifi modules:
+# Applications
+After config, you can use the following applications of the wifi module:
 
 * Under local area network(LAN), using RepetierHost/pronterface,etc.
 
