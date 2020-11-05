@@ -36,7 +36,7 @@ As long as the IP and port of the wifi module are connected to the host computer
 
 * Under local area network(LAN), using Cura slicer.
 
-Makerbase has developed the Cura plug-in——MKS Plugin, which can be used to transfer files and control printers after being installed on Cura. Since then, after slicing on Cura, the gcode file can be directly transmitted to the printer wirelessly, and the transmission speed is normally 100kBytes/s, which is very convenient.
+Makerbase has developed the Cura plug-in——[MKS Plugin](https://github.com/makerbase-mks/mks-wifi-plugin), which can be used to transfer files and control printers after being installed on Cura. Since then, after slicing on Cura, the gcode file can be directly transmitted to the printer wirelessly, and the transmission speed is normally 100kBytes/s, which is very convenient.
 
 * Control and monitor the printer through the MKS Cloud
 
