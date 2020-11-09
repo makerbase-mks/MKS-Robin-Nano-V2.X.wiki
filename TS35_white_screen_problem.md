@@ -5,3 +5,6 @@
 # The solution
 - Configuration.h file enable:  #define TFT_LVGL_UI_SPI
 - Copy Robin_nano35.bin file and assets folder to TF card, reset motherboard. [path:.pio\build\mks_robin_nano35]
+
+# Voides
+- [Solve MKS Robin Nano V2 white screen problem](https://www.youtube.com/watch?v=B9_JuKjhXXQ)
