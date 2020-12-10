@@ -10,17 +10,28 @@
 # Wiring:
 - Connect to “MT_DET1” on MKS Robin Nano V2 motherboard;
 
-# MKS Robin Nano V2 Firmware setting
-- In configuration.h
-  - Enable #define FILAMENT_RUNOUT_SENSOR
-  - Enable #define NOZZLE_PARK_FEATURE
+# Use LCD12864
+  ## MKS Robin Nano V2 Firmware settings 
+  - In configuration.h
+    - Enable #define FILAMENT_RUNOUT_SENSOR
+    - Enable #define NOZZLE_PARK_FEATURE
   
-- In pins_MKS_ROBIN_NANO_V2.h
-  - Add #define FIL_RUNOUT_PIN     PA4 //You can change to other pin
+  - In pins_MKS_ROBIN_NANO_V2.h
+    - Add #define FIL_RUNOUT_PIN     PA4 //You can change to other pin
 
-- In confiuration_adv.h
-  - Enable #define ADVANCED_PAUSE_FEATURE
-  
+  - In confiuration_adv.h
+    - Enable #define ADVANCED_PAUSE_FEATURE
+
+# Use MKS UI with MKS TS35
+  ## MKS Robin Nano V2 Firmware settings
+  - In pins_MKS_ROBIN_NANO_V2.h
+  ```
+    #define MT_DET_1_PIN                        PA4   // LVGL UI FILAMENT RUNOUT1 PIN
+    #define MT_DET_2_PIN                        PE6   // LVGL UI FILAMENT RUNOUT2 PIN
+    #define MT_DET_PIN_INVERTING                false // LVGL UI filament RUNOUT PIN STATE
+  ```
+  **Note**: You only set it pin and MT_DET_PIN_INVERTING, no need to make other settings  
+
 # How to use
 - Work with MKS TS35
   - Usage method
