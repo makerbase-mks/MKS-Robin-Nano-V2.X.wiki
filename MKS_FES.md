@@ -31,6 +31,8 @@
     #define MT_DET_PIN_INVERTING                false // LVGL UI filament RUNOUT PIN STATE
   ```
   **Note**: You only set it pin and MT_DET_PIN_INVERTING, no need to make other settings  
+  - Set printing pause position
+    - Set position by MKS TS35 display screen online: **Settings->Config->Advanced settings->Printing pause position settings**  
 
 # How to use
 - Work with MKS TS35
