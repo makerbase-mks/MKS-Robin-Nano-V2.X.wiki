@@ -42,4 +42,38 @@ Makerbase has developed the Cura plug-in——[MKS Plugin](https://github.com/ma
 
 Makerbase has specially developed cloud services for 3D printers and relative mobile apps, which not only provide model storage functions, but also support MKS WIFI link functions in the background. Users can upload model files to the server for free, or directly use the above model files. Using the mobile APP (MKS CLOUD), users can transfer the cloud model to the SD card or USB on the printer, and remotely control and monitor the printer.
 
-  
+# Use ESP3D firmware on MKS Robin WIFI
+Thanks to [Luc](https://github.com/luc-github), ESP3D firmware has added support with MKS Robin WIFI and MKS TFT WIFI, on the [ESP3D V3.0 Branch](https://github.com/luc-github/ESP3D/tree/3.0).
+ESP3D firmware is a well known firmware allows not only to have a cheap bridge between Wifi and serial, but also to have a web UI to configure wifi, to monitor 3D printer and even control it, and to make things easy, UI is fully customizable without reflashing FW. You can use it on MKS Robin WIFI as follows:
+## Get the wifi firmware
+MKS Wifi supports on ESP3D is on V3.0 branch, the lastest developing branch, so you can download the source from https://github.com/luc-github/ESP3D/tree/3.0, and please follow Luc’s advice:**Do not use it for production, in alpha stage - breaking changes can happen anytime - just be aware of that, but feel free to test it and feedback**
+## Config and Compile
+* You should use [Arduino IDE version 1.6.8 or later version](https://www.arduino.cc/en/software) to open the ESP3D project.
+* Prepare the board manager, refer to : https://github.com/luc-github/ESP3D/wiki/Install-Instructions
+* Config the esp8266 on Arduino IDE -> Tools -> Boards:
+
+>Board: Generic ESP8266 Module  
+Flash Mode: DOUT  
+Flash Frequency: 40Mhz  
+Flash Size: 4M (3M SPIFFS)  
+CPU Frequency: 160Mhz
+Debug Port: Disabled  
+Debug Level: None  
+Reset Method: CK  
+Upload Speed: 115200
+
+* Config the MKS uart mode on file of "Configuration.h"
+
+`#define COMMUNICATION_PROTOCOL MKS_SERIAL`
+
+* Compile the source, and export the binary file using: Sketch->Export Compiled Binary
+## Update the ESP3D firmware to MKS Robin WIFI
+* Find the binary file on the Sketch folder, and rename it to be "MksWifi.bin"
+* Copy "MksWifi.bin" to the TF card, insert to the mainboard and reboot, it will update automatically
+## Connect to the wifi
+* After the firmware update successfully, it will generate an AP hotpot named "ESP3D" and using the password as "12345678". Use your PC or mobile phone to connect to the hotpot
+* Visit the IP address of "192.168.0.1" in the browser, you will see a simple Web page of ESP3D
+* If it is the first time you update the ESP3D on the module, you should update the webUI on the web page. And the webUI can be downloaded from: https://github.com/luc-github/ESP3D-WEBUI/tree/3.0/dist/printer/production
+* After that , you can config the module to your router and control your 3d printer now
+
+More details you can refer to [Luc's wiki](https://github.com/luc-github/ESP3D/wiki).
