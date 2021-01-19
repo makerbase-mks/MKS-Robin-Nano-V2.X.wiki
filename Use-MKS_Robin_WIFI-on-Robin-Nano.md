@@ -49,7 +49,7 @@ ESP3D firmware is a well known firmware allows not only to have a cheap bridge b
 MKS Wifi supports on ESP3D is on V3.0 branch, the lastest developing branch, so you can download the source from https://github.com/luc-github/ESP3D/tree/3.0, and please follow Luc’s advice:**Do not use it for production, in alpha stage - breaking changes can happen anytime - just be aware of that, but feel free to test it and feedback**
 ## Config and Compile
 * You should use [Arduino IDE version 1.6.8 or later version](https://www.arduino.cc/en/software) to open the ESP3D project.
-* Prepare the board manager, refer to : https://github.com/luc-github/ESP3D/wiki/Install-Instructions
+* Prepare the board manager, refer to : https://github.com/luc-github/ESP3D/wiki/Install-Instructions#download-and-prepare-the-arduino-ide
 * Config the esp8266 on Arduino IDE -> Tools -> Boards:
 
 >Board: Generic ESP8266 Module  
