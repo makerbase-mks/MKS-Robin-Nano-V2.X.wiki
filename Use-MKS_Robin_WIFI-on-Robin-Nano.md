@@ -75,7 +75,7 @@ Upload Speed: 115200
 * Visit the IP address of "192.168.0.1" in the browser, you will see a simple Web page of ESP3D
 * If it is the first time you update the ESP3D on the module, you should update the webUI on the web page. And the webUI can be downloaded from: https://github.com/luc-github/ESP3D-WEBUI/tree/3.0/dist/printer/production
 * After that , you can config the module to your router and control your 3d printer now
-* Select the "Target firmware" to be Marlin on the web page: Settings ->features->System->Target firmware, otherwise the dashboard buttons will not be displayed.
+* Select the "Target firmware" to be Marlin on the web page: Settings ->features->System->Target firmware, otherwise the dashboard button will not be displayed.
 
 More details you can refer to [Luc's wiki](https://github.com/luc-github/ESP3D/wiki).
 ![](https://github.com/makerbase-mks/MKS-Robin-Nano-V2.X/blob/master/Images/ESP3D_WEB.png)
