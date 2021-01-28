@@ -14,13 +14,17 @@
 
 
   - 128x64 Marlin UI
-    - Configuration.h file : enable **#define SPI_GRAPHICAL_TFT**
+    - Configuration.h file : enable **#define MKS_ROBIN_TFT35**
+
+    - Configuration.h file : enable **#define TFT_CLASSIC_UI**
 
     - Configuration.h file : enable **#define TOUCH_SCREEN**
 
 
   - Color Marlin UI
-    - Configuration.h file : enable **#define TFT_480x320_SPI**
+    - Configuration.h file : enable **#define MKS_ROBIN_TFT35**
+
+    - Configuration.h file : enable **#define TFT_COLOR_UI**
 
     - Configuration.h file : enable **#define TOUCH_SCREEN**
 
