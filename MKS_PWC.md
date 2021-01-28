@@ -26,6 +26,7 @@
   ## Firmware settings
   - In pins_MKS_ROBIN_NANO_V2.h
   ```
+  #define MKSPWC
   #ifdef MKSPWC
     #define SUICIDE_PIN                       PB2   // Enable MKSPWC SUICIDE PIN
     #define SUICIDE_PIN_INVERTING             false // Enable MKSPWC PIN STATE
