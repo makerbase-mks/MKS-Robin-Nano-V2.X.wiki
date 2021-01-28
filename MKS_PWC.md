@@ -9,17 +9,15 @@
   
 # Use LCD12864
   ## Firmware setting
-  -  Configuration.h：
+  - In pins_MKS_ROBIN_NANO_V2.h
   ```
-  // Enable Power Supply Control
-  #define PSU_CONTROL
-  #define PSU_ACTIVE_HIGH true
-  ```
-  -  pins_MKS_ROBIN_NANO_V2.h file setting
-  ```
-  #define PS_ON_PIN                      PB2   // PW_OFF
-  #define KILL_PIN 			 PA2   // PW_DET
-  #define KILL_PIN_INVERTING 		 true  // 
+  #define MKSPWC
+  #ifdef MKSPWC
+    #define SUICIDE_PIN                       PB2   // Enable MKSPWC SUICIDE PIN
+    #define SUICIDE_PIN_INVERTING             false // Enable MKSPWC PIN STATE
+    #define KILL_PIN                          PA2   // Enable MKSPWC DET PIN
+    #define KILL_PIN_STATE                    true  // Enable MKSPWC PIN STATE
+  #endif 
   ```
 
 # Use MKS UI with MKS TS35 
