@@ -57,16 +57,18 @@
     -  Configuration_adv.h
     ```
     #if PROBE_SELECTED && !IS_KINEMATIC
-      #define MIN_PROBE_EDGE_LEFT MIN_PROBE_EDGE
-      #define MIN_PROBE_EDGE_RIGHT MIN_PROBE_EDGE
-      #define MIN_PROBE_EDGE_FRONT MIN_PROBE_EDGE
-      #define MIN_PROBE_EDGE_BACK MIN_PROBE_EDGE
+      #if PROBE_SELECTED && !IS_KINEMATIC
+      #define PROBING_MARGIN_LEFT PROBING_MARGIN
+      #define PROBING_MARGIN_RIGHT PROBING_MARGIN
+      #define PROBING_MARGIN_FRONT PROBING_MARGIN
+      #define PROBING_MARGIN_BACK PROBING_MARGIN
     #endif
     ```
 
 - 11.Set the number of grid points 3*3 
     -  Configuration.h：#define GRID_MAX_POINTS_X 3
 - 12.Add  "**set_bed_leveling_enabled(true);**" at the end of file:"**src -> gcode -> calibrate -> G28.cpp**" 
+![set_bed_leveling_enabled](https://github.com/makerbase-mks/MKS-Robin-Nano-V3.X/blob/main/hardware/Image-V3/set_bed_leveling_enabled.jpg)
 
 # 3D Touch replace z-axis endstop
 -  According to the "3D Touch replace z-axis endstop" requirements Connect motherboard
