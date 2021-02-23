@@ -1,21 +1,21 @@
 # MKS Robin Wifi
-MKS Robin Wifi is a wifi module intergated the ESP8266 chip which has been used widely on IoT application. Mks made this module for adapting Robin series boards, for example, Robin Nano V1.2/V2. Robin Nano V1.2 can runs with Mks Robin Nano firmware and marlin2.0, Robin V2.0 can only runs with marlin2.0(because we mainly promote marlin2.0). Actually, Mks Nano firmware has supported wifi module for a long time, and Marlin V2.0 need quite large transplant work, but we make it recently. So this wiki is mainly about Robin Wifi module runs with Marlin V2.0 firmware(both Nano V1.2 and V2.0).
+MKS Robin Wifi is a wifi module intergated the ESP8266 chip which has been used widely on IoT application. Mks made this module for adapting Robin series boards, for example, Robin Nano V1.2/V2/V3. Robin Nano V1.2 can runs with Mks Robin Nano firmware and marlin2.0, Robin Nano V2.0 and V3.0 can only runs with marlin2.0(because we mainly promote marlin2.0). Actually, Mks Nano firmware has supported wifi module for a long time, and Marlin V2.0 need quite large transplant work, but we make it recently. So this wiki is mainly about Robin Wifi module runs with Marlin V2.0 firmware(both Nano V1.2/V2.0 and V3.0).
 
 ## How to buy
 - MKS Robin WIFI on Aliexpress  [MKS Robin WIFI](https://www.aliexpress.com/item/32816882694.html)
 
 # Hardware connection
-Robin Nano V1.2/V2 has the wifi socket on board, just insert the MKS robin WiFi on it.
+Robin Nano V1.2/V2/V3 has the wifi socket on board, just insert the MKS robin WiFi on it.
 
 # Update Wifi firmware
 The wifi module has the factory firmware burned by default. You can check whether the firmware version is the latest from [MKS Github](https://github.com/makerbase-mks/MKS-WIFI/tree/master/firmware_release). If not, you can download the latest version of the bin file on github, copy it to the TF card, insert it into the robin nano V1.2/V2 motherboard, and restart the motherboard , The wifi module will automatically update the firmware.
 
-# Update Robin Nano V1.2/V2 firmware
+# Update Robin Nano V1.2/V2/V3 firmware
 
-Update the latest firmware: [https://github.com/makerbase-mks/Mks-Robin-Nano-Marlin2.0-Firmware](https://github.com/makerbase-mks/Mks-Robin-Nano-Marlin2.0-Firmware) (The current official marlin version still does not contain this part of the function, but we will submit it as soon as possible.)
+Update the latest firmware: [https://github.com/makerbase-mks/Mks-Robin-Nano-Marlin2.0-Firmware](https://github.com/makerbase-mks/Mks-Robin-Nano-Marlin2.0-Firmware) (The current official marlin Nano V3 version still does not contain this part of the function, but we will submit it as soon as possible.)
 
 ## Enable Robin Wifi
-Open the config option "#define USE_WIFI_FUNCTION 1" on the file of "configuration.h", the wifi function will be enabled(Actually it is enable by default).
+Open the config option "#define MKS_WIFI_MODULE" on the file of "configuration.h", the wifi function will be enabled(Actually it is enable by default).Currently only LVGL_UI supports MKS Wifi function.
 
 # Config the network
 If it is the first time you use the wifi module( or you change the network environment), you should config your router information first. There are 3 methods to config:
