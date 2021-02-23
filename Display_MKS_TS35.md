@@ -8,7 +8,7 @@
       - You needn't change it and MKS has config is OK, compile firmware
 
 
-    - If you download [marlin official](https://codeload.github.com/MarlinFirmware/Marlin)
+    - If you download [marlin official](https://github.com/MarlinFirmware/Marlin/tree/bugfix-2.0.x)
 
       - Configuration.h file : enable **#define TFT_LVGL_UI_SPI**
 
