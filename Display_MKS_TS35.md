@@ -10,21 +10,19 @@
 
     - If you download [marlin official](https://github.com/MarlinFirmware/Marlin/tree/bugfix-2.0.x)
 
-      - Configuration.h file : enable **#define TFT_LVGL_UI_SPI**
+      - Configuration.h file : enable **#define MKS_TS35_V2_0**
+      - Configuration.h file : enable **#define TFT_LVGL_UI**
+      - Configuration.h file : enable **#define TOUCH_SCREEN**
 
 
   - 128x64 Marlin UI
-    - Configuration.h file : enable **#define MKS_ROBIN_TFT35**
-
-    - Configuration.h file : enable **#define TFT_CLASSIC_UI**
-
-    - Configuration.h file : enable **#define TOUCH_SCREEN**
+      - Configuration.h file : enable **#define MKS_TS35_V2_0**
+      - Configuration.h file : enable **#define TFT_CLASSIC_UI**
+      - Configuration.h file : enable **#define TOUCH_SCREEN**
 
 
   - Color Marlin UI
-    - Configuration.h file : enable **#define MKS_ROBIN_TFT35**
-
-    - Configuration.h file : enable **#define TFT_COLOR_UI**
-
-    - Configuration.h file : enable **#define TOUCH_SCREEN**
+      - Configuration.h file : enable **#define MKS_TS35_V2_0**
+      - Configuration.h file : enable **#define TFT_COLOR_UI**
+      - Configuration.h file : enable **#define TOUCH_SCREEN**
 
