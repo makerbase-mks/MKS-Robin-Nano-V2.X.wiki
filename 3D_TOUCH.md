@@ -92,7 +92,7 @@
 3.After leveling is completed, the nozzle moves to the middle of the platform, and a folded A4 paper is placed under the nozzle:
 ![Adjust](https://github.com/makerbase-mks/MKS-Robin-Nano-V3.X/blob/main/hardware/Image-V3/Adjust.png)
 
-4.After the leveling is completed, the screen jumps to the **bl_touch_settings** interface, and the height of the z-axis can be adjusted to make dragging the paper have a little resistance. Click the **Save** button, wait for the machine to be idle, click the **Test** button, wait for the machine to reach the middle of the platform, and drag the paper. If the paper is too tight or too loose, continue to click the "+" or "-" button to adjust the z-axis height, so that the dragging paper has a little resistance Click **Save**, then wait for the machine to be idle, and click **Test** until the test result is correct.
+4.After the leveling is completed, the screen jumps to the **bl_touch_settings** interface, and the height of the z-axis can be adjusted to make dragging the paper have a little resistance. Click the **Save** button, wait for the machine to be idle, click the **Test** button, wait for the machine to reach the middle of the platform, and drag the paper. If the paper is too tight or too loose, continue to click the "+" or "-" button to adjust the z-axis height, so that the dragging paper has a little resistance click **Save**, then wait for the machine to be idle, and click **Test** until the test result is correct.
 ![Zoffset](https://github.com/makerbase-mks/MKS-Robin-Nano-V3.X/blob/main/hardware/Image-V3/Zoffset.png)
 
 5.After the test result is normal, perform a print test. If you need to fine-tune the print, you can enter **Operation->babystepping** to adjust the z-axis height.
